@@ -1,0 +1,33 @@
+@baseUrl = http://localhost:3333/
+
+//GET METODO ALL
+GET {{baseUrl}} 
+Content-Type: application/json
+
+#########################################################
+
+GET {{baseUrl}}
+Content-Type: application/json
+
+#########################################################
+
+POST {{baseUrl}} 
+Content-Type: application/json
+
+{
+  "name":"Carolina",
+  "phone":"48 995585558"
+}
+
+#########################################################
+
+PUT {{baseUrl}}
+Content-Type: application/json
+
+
+###
+
+DELETE  {{baseUrl}}
+Content-Type: application/json
+
+###
